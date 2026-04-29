@@ -1,0 +1,67 @@
+.redirect-field-wrap {
+    border: 2px solid #ccc;
+    padding: 20px 15px;
+    background-color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.redirect-field {
+    width: calc(100% - 60px);
+}
+
+.redirect-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 100px;
+}
+
+.redirect-checkbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.redirect-input {
+    display: flex;
+    flex-direction: column;
+}
+
+.redirect-add {
+    width: 100%;
+    text-align: center;
+    color: #2271b1;
+    background: #ccc;
+    height: 2px;
+    margin-top: 40px;
+}
+
+.redirect-add span {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    position: relative;
+    top: -18px;
+}
+
+.redirect-delete {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 18px;
+}
+
+.redirect-delete span {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    width: 36px;
+    height: 36px;
+}

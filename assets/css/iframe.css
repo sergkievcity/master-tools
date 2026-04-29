@@ -1,0 +1,27 @@
+#wpcontent {
+    height: 100vh;
+}
+
+#wpbody,
+#wpbody-content {
+    height: 100%;
+}
+
+.wrap {
+    height: 100%;
+}
+
+.iframe-wrap,
+.tab-content {
+    height: 100%;
+    position: relative;
+}
+
+.iframe-wrap iframe {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: #20292F;
+}

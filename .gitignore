@@ -1,0 +1,26 @@
+# Storage gate files (generated at runtime, contain credentials)
+includes/fm/storage/*.php
+includes/db-manager/storage/*.php
+
+# Keep index.php sentinels in storage dirs
+!includes/fm/storage/index.php
+!includes/db-manager/storage/index.php
+
+# Runtime-generated .htaccess files
+includes/fm/storage/.htaccess
+includes/db-manager/storage/.htaccess
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build / package artifacts
+*.zip
+node_modules/
+vendor/

@@ -1,0 +1,334 @@
+# Copyright (C) 2026 Serhii Kudelia
+# This file is distributed under the same license as the WP Master Tools plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Master Tools 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/master-tools\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-04-09T19:32:02+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: master-tools\n"
+
+#. Plugin Name of the plugin
+#: master-tools.php
+#: includes/admin/class-admin-menu.php:79
+#: includes/admin/class-admin-menu.php:80
+msgid "WP Master Tools"
+msgstr ""
+
+#. Description of the plugin
+#: master-tools.php
+msgid "WP Master Tools provides file editing, database management, header/body/footer code injection, robots.txt/htaccess editor, custom redirects and WordPress security hardening features — all in one place."
+msgstr ""
+
+#. Author of the plugin
+#: master-tools.php
+msgid "Serhii Kudelia"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:52
+#: includes/admin/class-admin-menu.php:67
+msgid "Main"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:56
+#: includes/admin/class-admin-menu.php:71
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:60
+#: includes/admin/class-admin-menu.php:88
+msgid "File Manager"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:75
+#: includes/admin/class-admin-menu.php:89
+msgid "DB Manager"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:90
+msgid "Inserts"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:91
+msgid "Redirects"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:92
+msgid "Security"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:103
+msgid "Security Settings"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:54
+msgid "Header insert"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:57
+#: includes/admin/class-settings-fields.php:64
+#: includes/admin/class-settings-fields.php:71
+msgid "Paste any code here"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:61
+msgid "Body insert (after opening &lt;body&gt; tag)"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:68
+msgid "Footer insert"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:75
+msgid "Enable custom robots.txt"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:84
+msgid "Paste your robots.txt content here"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:92
+msgid "Paste your .htaccess content here"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:98
+msgid "Redirect uppercase URLs to lowercase"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:101
+msgid "When enabled, any URL containing uppercase letters will be redirected to its lowercase equivalent."
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:104
+msgid "Normalise trailing slash"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:107
+msgid "When enabled, a trailing slash is enforced on all redirect destination URLs."
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:110
+msgid "Redirect rules"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:114
+msgid "Enable standalone auth for File Manager"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:117
+msgid "Allows access to the File Manager independently of WordPress. Use this before making risky code edits that could break the site. Creates a separate login and password for FM."
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:122
+#: includes/admin/class-settings-fields.php:142
+msgid "Login credentials"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:134
+msgid "Enable standalone auth for DB Manager"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:137
+msgid "Allows access to the DB Manager independently of WordPress. Use this before making risky database edits that could break the site. Creates a separate login and password for DB Manager."
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:154
+msgid "Enable custom login URL"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:157
+msgid "Replaces the default wp-login.php URL with a custom one."
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:160
+msgid "Custom login URL slug"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:165
+#: includes/admin/class-settings.php:55
+msgid "Force SSL on admin side"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:168
+msgid "Forces HTTPS for all wp-admin requests."
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:171
+msgid "Enable login attempt limiting"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:174
+msgid "Enables the login limitation settings below."
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:177
+msgid "Max login attempts (default: 3)"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:183
+msgid "Lockout duration in seconds (default: 300)"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:189
+msgid "Disable WordPress auto updates"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:192
+msgid "Disables automatic core and plugin updates."
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:195
+#: includes/admin/class-settings.php:58
+msgid "Disable WordPress feeds"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:198
+msgid "Disables all RSS and Atom feeds."
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:201
+#: includes/admin/class-settings.php:59
+msgid "Disable XML-RPC"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:204
+msgid "Disables the XML-RPC interface and removes its discovery link from &lt;head&gt;."
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:207
+msgid "Disable REST API"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:210
+msgid "Disables the WordPress REST API (wp-json) and removes related &lt;head&gt; links."
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:213
+msgid "Disable comments"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:216
+msgid "Disables comments on all post types and removes the Comments menu from wp-admin."
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:219
+msgid "Disable theme and plugin file editor"
+msgstr ""
+
+#: includes/admin/class-settings-fields.php:222
+msgid "Removes the built-in code editor from wp-admin (sets DISALLOW_FILE_EDIT)."
+msgstr ""
+
+#: includes/admin/class-settings.php:50
+msgid "Used to create redirects when needed"
+msgstr ""
+
+#: includes/admin/class-settings.php:51
+msgid "FM Manager settings"
+msgstr ""
+
+#: includes/admin/class-settings.php:52
+msgid "DB Manager Settings"
+msgstr ""
+
+#: includes/admin/class-settings.php:54
+msgid "Change login URL and limit login attempts"
+msgstr ""
+
+#: includes/admin/class-settings.php:56
+msgid "Limit login attempts"
+msgstr ""
+
+#: includes/admin/class-settings.php:57
+msgid "Disable WordPress core auto updates"
+msgstr ""
+
+#: includes/admin/class-settings.php:60
+msgid "Disable REST API (wp-json)"
+msgstr ""
+
+#: includes/admin/class-settings.php:61
+msgid "Remove comments and code editor"
+msgstr ""
+
+#: includes/class-storage-manager.php:158
+msgid "WP Admin"
+msgstr ""
+
+#: includes/class-storage-manager.php:160
+msgid "You are connecting to the database..."
+msgstr ""
+
+#: includes/plugin-settings-templates.php:318
+msgid "Make critical changes only in this url directly"
+msgstr ""
+
+#: includes/plugin-settings-templates.php:328
+msgid "Please select time period and press the button to save settings"
+msgstr ""
+
+#: includes/redirects/redirects.php:347
+msgid "To add a redirect click on"
+msgstr ""
+
+#: includes/redirects/redirects.php:354
+msgid "Add redirect"
+msgstr ""
+
+#: includes/redirects/redirect_field_template.php:26
+msgid "Convert to lowercase"
+msgstr ""
+
+#: includes/redirects/redirect_field_template.php:28
+msgid "Sometimes required to avoid redirect loops — when enabled, the destination URL is immediately lowercased."
+msgstr ""
+
+#: includes/redirects/redirect_field_template.php:38
+msgid "Use regex with"
+msgstr ""
+
+#: includes/redirects/redirect_field_template.php:40
+msgid "Enter only the pattern string in the From field, e.g. #^page/(.+)$#"
+msgstr ""
+
+#: includes/redirects/redirect_field_template.php:50
+msgid "Use regex capture groups {1}, {2}"
+msgstr ""
+
+#: includes/redirects/redirect_field_template.php:52
+msgid "In the To field, wrap capture group numbers in curly braces, e.g. {1}"
+msgstr ""
+
+#: includes/redirects/redirect_field_template.php:59
+msgid "From URL (relative path, no domain)"
+msgstr ""
+
+#: includes/redirects/redirect_field_template.php:68
+msgid "For the same domain a relative path is sufficient; for external domains provide the full URL."
+msgstr ""
+
+#: includes/redirects/redirect_field_template.php:69
+msgid "To URL (full URL for external domains)"
+msgstr ""
+
+#: includes/redirects/redirect_field_template.php:78
+msgid "HTTP code"
+msgstr ""
+
+#: includes/redirects/redirect_field_template.php:92
+msgid "Affects the order rules are applied — lower value means the rule fires earlier."
+msgstr ""
+
+#: includes/redirects/redirect_field_template.php:93
+msgid "Priority"
+msgstr ""
+
+#: includes/redirects/redirect_field_template.php:105
+msgid "Delete redirect"
+msgstr ""

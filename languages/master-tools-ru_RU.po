@@ -1,0 +1,333 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Master Tools 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/master-tools\n"
+"Last-Translator: Serhii Kudelia\n"
+"Language-Team: Russian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-04-09T19:32:09+00:00\n"
+"PO-Revision-Date: 2026-04-09T22:17:53+03:00\n"
+"Language: ru_RU\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: master-tools\n"
+
+#. Plugin Name of the plugin
+#: master-tools.php
+#: includes/admin/class-admin-menu.php:79
+#: includes/admin/class-admin-menu.php:80
+msgid "WP Master Tools"
+msgstr "WP Master Tools"
+
+#. Description of the plugin
+#: master-tools.php
+msgid "WP Master Tools provides file editing, database management, header/body/footer code injection, robots.txt/htaccess editor, custom redirects and WordPress security hardening features — all in one place."
+msgstr "WP Master Tools предоставляет редактирование файлов, управление базой данных, вставку кода в header/body/footer, редактор robots.txt и .htaccess, настройку редиректов и инструменты безопасности WordPress — всё в одном месте."
+
+#. Author of the plugin
+#: master-tools.php
+msgid "Serhii Kudelia"
+msgstr "Serhii Kudelia"
+
+#: includes/admin/class-admin-menu.php:52
+#: includes/admin/class-admin-menu.php:67
+msgid "Main"
+msgstr "Главная"
+
+#: includes/admin/class-admin-menu.php:56
+#: includes/admin/class-admin-menu.php:71
+msgid "Settings"
+msgstr "Настройки"
+
+#: includes/admin/class-admin-menu.php:60
+#: includes/admin/class-admin-menu.php:88
+msgid "File Manager"
+msgstr "Файловый менеджер"
+
+#: includes/admin/class-admin-menu.php:75
+#: includes/admin/class-admin-menu.php:89
+msgid "DB Manager"
+msgstr "Менеджер БД"
+
+#: includes/admin/class-admin-menu.php:90
+msgid "Inserts"
+msgstr "Вставки"
+
+#: includes/admin/class-admin-menu.php:91
+msgid "Redirects"
+msgstr "Редиректы"
+
+#: includes/admin/class-admin-menu.php:92
+msgid "Security"
+msgstr "Безопасность"
+
+#: includes/admin/class-admin-menu.php:103
+msgid "Security Settings"
+msgstr "Настройки безопасности"
+
+#: includes/admin/class-settings-fields.php:54
+msgid "Header insert"
+msgstr "Вставка в header"
+
+#: includes/admin/class-settings-fields.php:57
+#: includes/admin/class-settings-fields.php:64
+#: includes/admin/class-settings-fields.php:71
+msgid "Paste any code here"
+msgstr "Вставьте любой код сюда"
+
+#: includes/admin/class-settings-fields.php:61
+msgid "Body insert (after opening &lt;body&gt; tag)"
+msgstr "Вставка в body (после открывающего тега &lt;body&gt;)"
+
+#: includes/admin/class-settings-fields.php:68
+msgid "Footer insert"
+msgstr "Вставка в footer"
+
+#: includes/admin/class-settings-fields.php:75
+msgid "Enable custom robots.txt"
+msgstr "Включить свой robots.txt"
+
+#: includes/admin/class-settings-fields.php:84
+msgid "Paste your robots.txt content here"
+msgstr "Вставьте содержимое robots.txt сюда"
+
+#: includes/admin/class-settings-fields.php:92
+msgid "Paste your .htaccess content here"
+msgstr "Вставьте содержимое .htaccess сюда"
+
+#: includes/admin/class-settings-fields.php:98
+msgid "Redirect uppercase URLs to lowercase"
+msgstr "Редирект с URL в верхнем регистре на нижний"
+
+#: includes/admin/class-settings-fields.php:101
+msgid "When enabled, any URL containing uppercase letters will be redirected to its lowercase equivalent."
+msgstr "Если включено, любой URL с заглавными буквами будет перенаправлен на его вариант в нижнем регистре."
+
+#: includes/admin/class-settings-fields.php:104
+msgid "Normalise trailing slash"
+msgstr "Нормализация завершающего слеша"
+
+#: includes/admin/class-settings-fields.php:107
+msgid "When enabled, a trailing slash is enforced on all redirect destination URLs."
+msgstr "Если включено, завершающий слеш будет принудительно добавляться ко всем URL-адресам назначения редиректов."
+
+#: includes/admin/class-settings-fields.php:110
+msgid "Redirect rules"
+msgstr "Правила редиректов"
+
+#: includes/admin/class-settings-fields.php:114
+msgid "Enable standalone auth for File Manager"
+msgstr "Включить автономную авторизацию для файлового менеджера"
+
+#: includes/admin/class-settings-fields.php:117
+msgid "Allows access to the File Manager independently of WordPress. Use this before making risky code edits that could break the site. Creates a separate login and password for FM."
+msgstr "Позволяет работать с файловым менеджером независимо от WordPress. Используйте это перед рискованными правками кода, которые могут сломать сайт. Создаёт отдельный логин и пароль для FM."
+
+#: includes/admin/class-settings-fields.php:122
+#: includes/admin/class-settings-fields.php:142
+msgid "Login credentials"
+msgstr "Данные для входа"
+
+#: includes/admin/class-settings-fields.php:134
+msgid "Enable standalone auth for DB Manager"
+msgstr "Включить автономную авторизацию для менеджера БД"
+
+#: includes/admin/class-settings-fields.php:137
+msgid "Allows access to the DB Manager independently of WordPress. Use this before making risky database edits that could break the site. Creates a separate login and password for DB Manager."
+msgstr "Позволяет работать с менеджером базы данных независимо от WordPress. Используйте это перед рискованными правками БД, которые могут сломать сайт. Создаёт отдельный логин и пароль для менеджера БД."
+
+#: includes/admin/class-settings-fields.php:154
+msgid "Enable custom login URL"
+msgstr "Включить произвольный URL входа"
+
+#: includes/admin/class-settings-fields.php:157
+msgid "Replaces the default wp-login.php URL with a custom one."
+msgstr "Заменяет стандартный URL wp-login.php на произвольный."
+
+#: includes/admin/class-settings-fields.php:160
+msgid "Custom login URL slug"
+msgstr "Слаг произвольного URL входа"
+
+#: includes/admin/class-settings-fields.php:165
+#: includes/admin/class-settings.php:55
+msgid "Force SSL on admin side"
+msgstr "Принудительный SSL в админке"
+
+#: includes/admin/class-settings-fields.php:168
+msgid "Forces HTTPS for all wp-admin requests."
+msgstr "Принудительно использует HTTPS для всех запросов в wp-admin."
+
+#: includes/admin/class-settings-fields.php:171
+msgid "Enable login attempt limiting"
+msgstr "Включить ограничение попыток входа"
+
+#: includes/admin/class-settings-fields.php:174
+msgid "Enables the login limitation settings below."
+msgstr "Включает настройки ограничения входа, указанные ниже."
+
+#: includes/admin/class-settings-fields.php:177
+msgid "Max login attempts (default: 3)"
+msgstr "Максимум попыток входа (по умолчанию: 3)"
+
+#: includes/admin/class-settings-fields.php:183
+msgid "Lockout duration in seconds (default: 300)"
+msgstr "Длительность блокировки в секундах (по умолчанию: 300)"
+
+#: includes/admin/class-settings-fields.php:189
+msgid "Disable WordPress auto updates"
+msgstr "Отключить автообновления WordPress"
+
+#: includes/admin/class-settings-fields.php:192
+msgid "Disables automatic core and plugin updates."
+msgstr "Отключает автоматическое обновление ядра и плагинов."
+
+#: includes/admin/class-settings-fields.php:195
+#: includes/admin/class-settings.php:58
+msgid "Disable WordPress feeds"
+msgstr "Отключить фиды WordPress"
+
+#: includes/admin/class-settings-fields.php:198
+msgid "Disables all RSS and Atom feeds."
+msgstr "Отключает все RSS и Atom-фиды."
+
+#: includes/admin/class-settings-fields.php:201
+#: includes/admin/class-settings.php:59
+msgid "Disable XML-RPC"
+msgstr "Отключить XML-RPC"
+
+#: includes/admin/class-settings-fields.php:204
+msgid "Disables the XML-RPC interface and removes its discovery link from &lt;head&gt;."
+msgstr "Отключает интерфейс XML-RPC и удаляет ссылку его обнаружения из &lt;head&gt;."
+
+#: includes/admin/class-settings-fields.php:207
+msgid "Disable REST API"
+msgstr "Отключить REST API"
+
+#: includes/admin/class-settings-fields.php:210
+msgid "Disables the WordPress REST API (wp-json) and removes related &lt;head&gt; links."
+msgstr "Отключает REST API WordPress (wp-json) и удаляет связанные ссылки из &lt;head&gt;."
+
+#: includes/admin/class-settings-fields.php:213
+msgid "Disable comments"
+msgstr "Отключить комментарии"
+
+#: includes/admin/class-settings-fields.php:216
+msgid "Disables comments on all post types and removes the Comments menu from wp-admin."
+msgstr "Отключает комментарии для всех типов записей и убирает пункт «Комментарии» из меню wp-admin."
+
+#: includes/admin/class-settings-fields.php:219
+msgid "Disable theme and plugin file editor"
+msgstr "Отключить редактор файлов тем и плагинов"
+
+#: includes/admin/class-settings-fields.php:222
+msgid "Removes the built-in code editor from wp-admin (sets DISALLOW_FILE_EDIT)."
+msgstr "Убирает встроенный редактор кода из wp-admin (устанавливает DISALLOW_FILE_EDIT)."
+
+#: includes/admin/class-settings.php:50
+msgid "Used to create redirects when needed"
+msgstr "Используется для создания редиректов при необходимости"
+
+#: includes/admin/class-settings.php:51
+msgid "FM Manager settings"
+msgstr "Настройки файлового менеджера"
+
+#: includes/admin/class-settings.php:52
+msgid "DB Manager Settings"
+msgstr "Настройки менеджера БД"
+
+#: includes/admin/class-settings.php:54
+msgid "Change login URL and limit login attempts"
+msgstr "Изменить URL входа и ограничить попытки входа"
+
+#: includes/admin/class-settings.php:56
+msgid "Limit login attempts"
+msgstr "Ограничение попыток входа"
+
+#: includes/admin/class-settings.php:57
+msgid "Disable WordPress core auto updates"
+msgstr "Отключить автообновления ядра WordPress"
+
+#: includes/admin/class-settings.php:60
+msgid "Disable REST API (wp-json)"
+msgstr "Отключить REST API (wp-json)"
+
+#: includes/admin/class-settings.php:61
+msgid "Remove comments and code editor"
+msgstr "Удалить комментарии и редактор кода"
+
+#: includes/class-storage-manager.php:158
+msgid "WP Admin"
+msgstr "WP Admin"
+
+#: includes/class-storage-manager.php:160
+msgid "You are connecting to the database..."
+msgstr "Выполняется подключение к базе данных..."
+
+#: includes/plugin-settings-templates.php:318
+msgid "Make critical changes only in this url directly"
+msgstr "Критические изменения вносите только по этой ссылке напрямую"
+
+#: includes/plugin-settings-templates.php:328
+msgid "Please select time period and press the button to save settings"
+msgstr "Выберите период времени и нажмите кнопку для сохранения настроек"
+
+#: includes/redirects/redirects.php:347
+msgid "To add a redirect click on"
+msgstr "Чтобы добавить редирект, нажмите на"
+
+#: includes/redirects/redirects.php:354
+msgid "Add redirect"
+msgstr "Добавить редирект"
+
+#: includes/redirects/redirect_field_template.php:26
+msgid "Convert to lowercase"
+msgstr "Преобразовать в нижний регистр"
+
+#: includes/redirects/redirect_field_template.php:28
+msgid "Sometimes required to avoid redirect loops — when enabled, the destination URL is immediately lowercased."
+msgstr "Иногда необходимо для избежания цепочки редиректов — при включении URL назначения сразу переводится в нижний регистр."
+
+#: includes/redirects/redirect_field_template.php:38
+msgid "Use regex with"
+msgstr "Использовать регулярное выражение с"
+
+#: includes/redirects/redirect_field_template.php:40
+msgid "Enter only the pattern string in the From field, e.g. #^page/(.+)$#"
+msgstr "В поле «Откуда» вводите только строку шаблона, например #^page/(.+)$#"
+
+#: includes/redirects/redirect_field_template.php:50
+msgid "Use regex capture groups {1}, {2}"
+msgstr "Использовать группы захвата регулярного выражения {1}, {2}"
+
+#: includes/redirects/redirect_field_template.php:52
+msgid "In the To field, wrap capture group numbers in curly braces, e.g. {1}"
+msgstr "В поле «Куда» заключайте номера групп захвата в фигурные скобки, например {1}"
+
+#: includes/redirects/redirect_field_template.php:59
+msgid "From URL (relative path, no domain)"
+msgstr "Откуда (относительный путь, без домена)"
+
+#: includes/redirects/redirect_field_template.php:68
+msgid "For the same domain a relative path is sufficient; for external domains provide the full URL."
+msgstr "Для того же домена достаточно относительного пути; для внешних доменов укажите полный URL."
+
+#: includes/redirects/redirect_field_template.php:69
+msgid "To URL (full URL for external domains)"
+msgstr "Куда (полный URL для внешних доменов)"
+
+#: includes/redirects/redirect_field_template.php:78
+msgid "HTTP code"
+msgstr "HTTP-код"
+
+#: includes/redirects/redirect_field_template.php:92
+msgid "Affects the order rules are applied — lower value means the rule fires earlier."
+msgstr "Влияет на порядок применения правил — чем меньше значение, тем раньше срабатывает правило."
+
+#: includes/redirects/redirect_field_template.php:93
+msgid "Priority"
+msgstr "Приоритет"
+
+#: includes/redirects/redirect_field_template.php:105
+msgid "Delete redirect"
+msgstr "Удалить редирект"
