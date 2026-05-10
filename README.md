@@ -1,14 +1,38 @@
 # Master Tools — WordPress Plugin
 
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-21759b)
+![PHP](https://img.shields.io/badge/PHP-7.4%2B-777bb4)
+![License](https://img.shields.io/badge/license-GPLv2-green)
+
 All-in-one webmaster toolkit: file manager, database manager, code inserts, redirects, robots.txt / .htaccess editor and security hardening.
+
+<!-- Add screenshots here -->
+<!-- ![Master Tools Screenshot](assets/img/screenshot-1.png) -->
+
+## Why Master Tools?
+
+Most WordPress sites end up installing 5–7 separate plugins to cover the basics: a file manager, a database tool, a redirect manager, a code insert plugin, a security hardener... Each one adds its own menu, its own settings page, its own update to maintain.
+
+Master Tools replaces all of them with a single plugin that covers every day-to-day webmaster need — without the clutter.
+
+## Emergency Access — Standalone Mode
+
+The File Manager and Database Manager include an optional **standalone auth mode**: a time-limited, token-protected URL that works even when WordPress itself is broken (white screen, login loop, plugin conflict).
+
+- Generates a unique gate file with a secure token
+- Token is stored in an `HttpOnly`, `SameSite=Strict` cookie
+- Automatically expires — enable only when you need it, disable when done
+
+This is the feature that sets Master Tools apart from other all-in-one plugins.
 
 ## Features
 
 ### File Manager
-Browse, edit, upload and delete files directly from the WordPress admin. Access is protected by WordPress authentication and an optional standalone auth mode with a time-limited secure token — useful when you need file access even if WordPress itself is broken.
+Browse, edit, upload and delete files directly from the WordPress admin. Powered by Tiny File Manager 2.5.3.
 
 ### Database Manager
-Powered by [Adminer 5.4.1](https://www.adminer.org). Manage your database tables, run queries and export data without leaving the admin panel. Like the File Manager, it supports a standalone auth mode for emergency access.
+Powered by [Adminer 5.4.1](https://www.adminer.org). Manage tables, run queries and export data without leaving the admin panel.
 
 ### Code Inserts
 Inject arbitrary code into `<head>`, `<body>` (after the opening tag), or the footer of every page — useful for analytics scripts, tag managers, or custom CSS/JS.
@@ -63,7 +87,7 @@ The File Manager and Database Manager are protected by multiple layers:
 
 1. WordPress authentication — only administrators (`manage_options`) can access these tools.
 2. Nonce verification on every request.
-3. An optional standalone auth mode that generates a unique, time-limited gate file with a secure token stored in an `HttpOnly`, `SameSite=Strict` cookie. Intended for emergency use only — disable when not needed.
+3. An optional standalone auth mode — see [Emergency Access](#emergency-access--standalone-mode) above.
 
 ## Third-party libraries
 
