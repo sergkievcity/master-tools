@@ -7,8 +7,15 @@
 
 All-in-one webmaster toolkit: file manager, database manager, code inserts, redirects, robots.txt / .htaccess editor and security hardening.
 
-<!-- Add screenshots here -->
-<!-- ![Master Tools Screenshot](assets/img/screenshot-1.png) -->
+## Screenshots
+
+![File Manager](assets/img/screenshot-file-manager.png)
+![File Manager — Standalone Mode](assets/img/screenshot-file-manager-standalone.png)
+![Database Manager](assets/img/screenshot-db-manager.png)
+![Database Manager — Standalone Mode](assets/img/screenshot-db-manager-standalone.png)
+![Redirects](assets/img/screenshot-redirects.png)
+![Security](assets/img/screenshot-security.png)
+![Code Inserts](assets/img/screenshot-code-inserts.png)
 
 ## Why Master Tools?
 
